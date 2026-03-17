@@ -1,0 +1,6 @@
+name = "{{PROJECT_NAME}}"
+main = "agent.js"
+compatibility_date = "2024-01-01"
+
+[vars]
+# Set ATXP_CONNECTION as a secret: npx wrangler secret put ATXP_CONNECTION
